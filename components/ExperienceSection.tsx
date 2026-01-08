@@ -56,29 +56,29 @@ export default function ExperienceSection() {
       transition={{ duration: 0.6, delay: 0.1 }}
       className="bg-white dark:bg-[#111111] rounded-2xl shadow-lg border border-gray-200/50 dark:border-[#333333]/50 h-fit"
     >
-      <div className="p-6">
+      <div className="p-4">
         <motion.div 
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.2 }}
-          className="flex items-center gap-3 mb-6"
+          className="flex items-center gap-2 mb-4"
         >
           <motion.div 
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.5, delay: 0.3 }}
-            className="p-2 bg-blue-100 dark:bg-[#333333]/30 rounded-xl"
+            className="p-1.5 bg-blue-100 dark:bg-[#333333]/30 rounded-lg"
           >
-            <Briefcase size={20} className="text-blue-600 dark:text-blue-400" />
+            <Briefcase size={18} className="text-blue-600 dark:text-blue-400" />
           </motion.div>
-          <h2 className="text-xl font-bold text-gray-900 dark:text-white">Experience</h2>
+          <h2 className="text-lg font-bold text-gray-900 dark:text-white">Experience</h2>
         </motion.div>
 
         <motion.div 
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.4 }}
-          className="space-y-6"
+          className="space-y-5"
         >
           {experiences.map((exp, index) => (
             <motion.div
@@ -86,27 +86,27 @@ export default function ExperienceSection() {
               initial={{ opacity: 0, x: -20 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6, delay: 0.5 + index * 0.1 }}
-              className="relative pl-6 border-l-2 border-gray-200 dark:border-[#333333] last:border-l-0 pb-6 last:pb-0"
+              className="relative pl-5 border-l-2 border-gray-200 dark:border-[#333333] last:border-l-0 pb-5 last:pb-0"
             >
               <div className="absolute -left-2 top-0 w-4 h-4 bg-blue-500 rounded-full border-4 border-white dark:border-[#111111]"></div>
 
-              <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between mb-3">
+              <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between mb-2">
                 <div>
-                  <h3 className="text-lg font-semibold text-gray-900 dark:text-white">{exp.title}</h3>
-                  <p className="text-cyan-600 dark:text-cyan-400 font-medium text-sm">{exp.company}</p>
+                  <h3 className="text-sm font-semibold text-gray-900 dark:text-white leading-tight">{exp.title}</h3>
+                  <p className="text-cyan-600 dark:text-cyan-400 font-medium text-xs">{exp.company}</p>
                 </div>
                 <span className="text-xs text-gray-500 dark:text-gray-400 mt-1 lg:mt-0">{exp.period}</span>
               </div>
 
-              <p className="text-gray-600 dark:text-gray-300 mb-3 text-sm leading-relaxed">{exp.description}</p>
+              <p className="text-gray-600 dark:text-gray-300 mb-2 text-xs leading-relaxed">{exp.description}</p>
 
               <motion.div 
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.7 + index * 0.1 }}
-                className="mb-3"
+                className="mb-2"
               >
-                <h4 className="font-medium text-gray-900 dark:text-white mb-2 text-sm">Key Achievements</h4>
+                <h4 className="font-medium text-gray-900 dark:text-white mb-1.5 text-xs">Key Achievements</h4>
                 <ul className="space-y-1">
                   {exp.achievements.map((achievement, i) => (
                     <motion.li 
@@ -116,8 +116,8 @@ export default function ExperienceSection() {
                       transition={{ duration: 0.4, delay: 0.8 + index * 0.1 + i * 0.05 }}
                       className="flex items-start gap-2"
                     >
-                      <CheckCircle size={14} className="text-green-500 mt-0.5 flex-shrink-0" />
-                      <span className="text-xs text-gray-600 dark:text-gray-300">{achievement}</span>
+                      <CheckCircle size={12} className="text-green-500 mt-0.5 flex-shrink-0" />
+                      <span className="text-xs text-gray-600 dark:text-gray-300 leading-relaxed">{achievement}</span>
                     </motion.li>
                   ))}
                 </ul>
@@ -128,7 +128,7 @@ export default function ExperienceSection() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 1.0 + index * 0.1 }}
               >
-                <h4 className="font-medium text-gray-900 dark:text-white mb-2 text-sm">Technologies & Skills</h4>
+                <h4 className="font-medium text-gray-900 dark:text-white mb-1.5 text-xs">Technologies & Skills</h4>
                 <div className="flex flex-wrap gap-1">
                   {exp.skills.map((skill, skillIndex) => (
                     <motion.span
@@ -136,7 +136,7 @@ export default function ExperienceSection() {
                       initial={{ opacity: 0, scale: 0.8 }}
                       animate={{ opacity: 1, scale: 1 }}
                       transition={{ duration: 0.3, delay: 1.1 + index * 0.1 + skillIndex * 0.05 }}
-                      className="px-2 py-1 text-xs font-medium bg-gray-100 dark:bg-[#333333] text-gray-700 dark:text-gray-300 rounded-lg"
+                      className="px-2 py-1 text-xs font-medium bg-gray-100 dark:bg-[#333333] text-gray-700 dark:text-gray-300 rounded-md"
                     >
                       {skill}
                     </motion.span>

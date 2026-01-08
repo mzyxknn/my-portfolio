@@ -64,7 +64,7 @@ export default function Sidebar() {
     { icon: Instagram, href: "https://www.instagram.com/mcbn_prcll/", label: "Instagram" },
   ]
 
-  const tags = ["UI/UX Designer", "Software Developer", "Graphics Designer", "Technical Support"]
+  const tags = ["UI/UX Designer • Developer  • IT Support"]
 
   const languageSkills = [
     { name: "English", level: "Intermediate", percentage: 85 },
@@ -295,9 +295,9 @@ export default function Sidebar() {
                 </div>
                 <ul className="text-xs text-gray-600 dark:text-gray-300 space-y-1">
                   <li>• Creating user-centered digital solutions</li>
-                  <li>• Developing modern software applications</li>
                   <li>• Designing impactful visuals and branding</li>
-                  <li>• Delivering reliable technical support</li>
+                  <li>• Developing modern software applications</li>
+                  <li>• Delivering reliable IT support</li>
                   {/*<li>• Collaborating closely with cross-functional Agile teams to deliver functional, scalable applications with user-centered design and technical alignment.</li>
                   <li>• Collaborating closely with cross-functional Agile teams to ensure design aligns with sprint goals and technical feasibility.</li>
                   <li>• Collaborating in agile teams to deliver functional, scalable applications with clarity and structure.</li>
