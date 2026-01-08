@@ -41,7 +41,6 @@ export default function SkillsSection() {
         "Usability Testing",
       ],
     },
-    ,
     {
       title: "IT Support",
       skills: [
@@ -64,7 +63,7 @@ export default function SkillsSection() {
     },
     {
       title: "Soft Skills",
-      skills: ["Problem Solving", "Communication", "Adaptability","Flexibility", "Fast-Learner", "Detail-Oriented", "Collaboration", "Leadership", "Time Management", "Curiosity"],
+      skills: ["Problem Solving", "Communication", "Adaptability", "Flexibility", "Fast-Learner", "Detail-Oriented", "Collaboration", "Leadership", "Time Management", "Curiosity"],
     },
   ]
 

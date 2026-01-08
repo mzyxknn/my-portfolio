@@ -64,7 +64,7 @@ export default function Sidebar() {
     { icon: Instagram, href: "https://www.instagram.com/mcbn_prcll/", label: "Instagram" },
   ]
 
-  const tags = ["UI/UX Designer • Developer  • IT Support"]
+  const tags = ["UI/UX Designer", "Developer", "IT Support"]
 
   const languageSkills = [
     { name: "English", level: "Intermediate", percentage: 85 },

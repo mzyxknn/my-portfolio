@@ -82,13 +82,12 @@ export default function CredentialsSection() {
       category: "Workshops",
       previewUrl: "#",
     },
-    ,
     {
       title: "TESDA NC II Computer Systems Servicing Certificate",
       issuer: "TESDA",
       year: "2025",
       logo: "/logos/onclick.png",
-      category: "Tesda",
+      category: "TESDA",
       previewUrl: "#",
     },
   ]
