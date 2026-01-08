@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useState, useEffect } from "react"
 import { motion } from "framer-motion"
 import {
   Instagram,
@@ -21,6 +21,41 @@ import Image from "next/image"
 
 export default function Sidebar() {
   const [activeTab, setActiveTab] = useState<"about" | "contact">("about")
+  const [isFlipped, setIsFlipped] = useState(false)
+  const [isMobile, setIsMobile] = useState(false)
+
+  // Detect if device is mobile
+  useEffect(() => {
+    const checkIsMobile = () => {
+      setIsMobile(window.innerWidth < 768) // md breakpoint
+    }
+    
+    checkIsMobile()
+    window.addEventListener('resize', checkIsMobile)
+    
+    return () => window.removeEventListener('resize', checkIsMobile)
+  }, [])
+
+  // Handle profile image interaction
+  const handleProfileInteraction = {
+    // Desktop: hover to flip
+    onMouseEnter: () => {
+      if (!isMobile) {
+        setIsFlipped(true)
+      }
+    },
+    onMouseLeave: () => {
+      if (!isMobile) {
+        setIsFlipped(false)
+      }
+    },
+    // Mobile: click to toggle
+    onClick: () => {
+      if (isMobile) {
+        setIsFlipped(!isFlipped)
+      }
+    }
+  }
 
   const socialLinks = [
     { icon: Linkedin, href: "https://www.linkedin.com/in/mcbennycopperprecillla/", label: "LinkedIn" },
@@ -80,15 +115,40 @@ export default function Sidebar() {
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.6, delay: 0.3 }}
-          className="w-32 h-32 mx-auto mb-4 rounded-2xl overflow-hidden bg-gradient-to-br from-gray-200 to-gray-300 dark:from-gray-600 dark:to-gray-700"
+          className="w-32 h-32 mx-auto mb-4 perspective-1000"
+          {...handleProfileInteraction}
         >
-          <Image
-            src="/profile.jpg?height=128&width=128"
-            alt="Mc Benny Copper R. Precilla"
-            width={128}
-            height={128}
-            className="w-full h-full object-cover object-top"
-          />
+          <div 
+            className={`relative w-full h-full transition-transform duration-700 transform-style-preserve-3d ${
+              isMobile ? 'cursor-pointer' : 'cursor-default'
+            } ${isFlipped ? 'rotate-y-180' : ''}`}
+          >
+            {/* Front side - Default profile image with card styling */}
+            <div className="absolute inset-0 w-full h-full backface-hidden rounded-2xl overflow-hidden bg-gradient-to-br from-gray-200 to-gray-300 dark:from-gray-600 dark:to-gray-700">
+              <Image
+                src="/profile.jpg?height=128&width=128"
+                alt="Mc Benny Copper R. Precilla"
+                width={128}
+                height={128}
+                className="w-full h-full object-cover object-top"
+              />
+            </div>
+            
+            {/* Back side - Alternative image with card styling */}
+            <div className="absolute inset-0 w-full h-full backface-hidden rotate-y-180 rounded-2xl overflow-hidden bg-gradient-to-br from-gray-200 to-gray-300 dark:from-gray-600 dark:to-gray-700">
+              <Image
+                src="/profile-alt.JPG?height=128&width=128"
+                alt="Mc Benny Copper R. Precilla - Alternative"
+                width={128}
+                height={128}
+                className="w-full h-full object-cover object-top"
+                onError={(e) => {
+                  // Fallback to placeholder if profile-alt.JPG doesn't exist
+                  e.currentTarget.src = "/placeholder.svg?height=128&width=128"
+                }}
+              />
+            </div>
+          </div>
         </motion.div>
         <motion.div
           initial={{ opacity: 0, y: 10 }}
