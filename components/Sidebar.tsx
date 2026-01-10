@@ -342,6 +342,7 @@ export default function Sidebar() {
                 <div>
                   <p className="text-xs font-medium text-gray-900 dark:text-white">Email</p>
                   <p className="text-xs text-gray-600 dark:text-gray-300">mcbencopper04@gmail.com</p>
+                  <p className="text-xs text-gray-600 dark:text-gray-300">mbcr.precilla@gmail.com</p>
                 </div>
               </div>
 
