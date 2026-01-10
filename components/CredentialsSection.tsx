@@ -10,21 +10,41 @@ export default function CredentialsSection() {
   const [expandedCategories, setExpandedCategories] = useState<Record<string, boolean>>({})
 
   const certifications = [
+    // AI Category
     {
-      title: "Create High-Fidelity Designs and Prototypes in Figma",
+      title: "Google AI Essentials Certificate",
       issuer: "Coursera",
-      year: "2025",
-      logo: "/logos/uxd.png",
-      category: "UX",
-      previewUrl: "#", // Add actual certificate URLs
+      year: "2024",
+      logo: "/logos/google-ai.png",
+      category: "AI",
+      previewUrl: "https://drive.google.com/file/d/1xNp5HExmFYr4G1awVel42jzlKuwdeEbj/view?usp=drive_link",
     },
+    // Cybersecurity Category
     {
-      title: "Foundations of User Experience (UX) Design",
+      title: "Office of the CISO Institute: Cybersecurity Essentials",
+      issuer: "Coursera",
+      year: "2025",
+      logo: "/logos/ciso.png",
+      category: "Cybersecurity",
+      previewUrl: "https://drive.google.com/file/d/1NUvQ31eXp3kbhpn9e0_ilnICp7wcwd-m/view?usp=drive_link",
+    },
+    // TESDA Category
+    {
+      title: "TESDA NC II Computer Systems Servicing Certificate",
+      issuer: "TESDA",
+      year: "2025",
+      logo: "/logos/onclick.png",
+      category: "TESDA",
+      previewUrl: "https://drive.google.com/file/d/1LAqvhx5c4ZUgLdDLhVvsm9lkQqy6ncw0/view?usp=drive_link",
+    },
+    // UX Category (sorted A-Z by title)
+    {
+      title: "Build Wireframes and Low-Fidelity Prototypes",
       issuer: "Coursera",
       year: "2025",
       logo: "/logos/uxd.png",
       category: "UX",
-      previewUrl: "#",
+      previewUrl: "https://drive.google.com/file/d/1ulIlNiMqnMEZnvTcIot6a210PSO_KYwa/view?usp=drive_link",
     },
     {
       title: "Conduct UX Research and Test Early Concepts",
@@ -32,15 +52,23 @@ export default function CredentialsSection() {
       year: "2025",
       logo: "/logos/uxd.png",
       category: "UX",
-      previewUrl: "#",
+      previewUrl: "https://drive.google.com/file/d/1DHd6uFawNc28jERN_qTzHPkUJBprdoi5/view?usp=drive_link",
     },
     {
-      title: "Build Wireframes and Low-Fidelity Prototypes",
+      title: "Create High-Fidelity Designs and Prototypes in Figma",
       issuer: "Coursera",
       year: "2025",
       logo: "/logos/uxd.png",
       category: "UX",
-      previewUrl: "#",
+      previewUrl: "https://drive.google.com/file/d/1e4ptxlkPkBuD3leWHZt_x7JPFK2u9RiZ/view?usp=drive_link",
+    },
+    {
+      title: "Foundations of User Experience (UX) Design",
+      issuer: "Coursera",
+      year: "2025",
+      logo: "/logos/uxd.png",
+      category: "UX",
+      previewUrl: "https://drive.google.com/file/d/13nJJ2_ZsVCOijq-aQRruAWtdTP21b3mR/view?usp=drive_link",
     },
     {
       title: "Start the UX Design Process: Empathize, Define, and Ideate",
@@ -48,31 +76,16 @@ export default function CredentialsSection() {
       year: "2025",
       logo: "/logos/uxd.png",
       category: "UX",
-      previewUrl: "#",
+      previewUrl: "https://drive.google.com/file/d/1XbQWdKsMG6Ht2xMtj8B51RvNEvm6rCVi/view?usp=drive_link",
     },
-    {
-      title: "Office of the CISO Institute: Cybersecurity Essentials",
-      issuer: "Coursera",
-      year: "2025",
-      logo: "/logos/ciso.png",
-      category: "Cybersecurity",
-      previewUrl: "#",
-    },
-    {
-      title: "Google AI Essentials Certificate",
-      issuer: "Coursera",
-      year: "2024",
-      logo: "/logos/google-ai.png",
-      category: "AI",
-      previewUrl: "#",
-    },
+    // Workshops Category (sorted A-Z by title)
     {
       title: "Bicol IT Students Congress (BITSCON) 2024",
       issuer: "Camarines Norte State College",
       year: "2024",
       logo: "/logos/bitscon.png",
       category: "Workshops",
-      previewUrl: "#",
+      previewUrl: "https://drive.google.com/file/d/1myRR1hLj-xquoPFiDzMXESWE-XnZ0PLc/view?usp=drive_link",
     },
     {
       title: "ON CLICK 2.0: Logo Design Workshop Certificate",
@@ -80,14 +93,6 @@ export default function CredentialsSection() {
       year: "2022",
       logo: "/logos/onclick.png",
       category: "Workshops",
-      previewUrl: "#",
-    },
-    {
-      title: "TESDA NC II Computer Systems Servicing Certificate",
-      issuer: "TESDA",
-      year: "2025",
-      logo: "/logos/onclick.png",
-      category: "TESDA",
       previewUrl: "#",
     },
   ]
