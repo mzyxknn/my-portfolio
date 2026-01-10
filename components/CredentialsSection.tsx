@@ -200,9 +200,9 @@ export default function CredentialsSection() {
                   <Image
                     src={edu.logo}
                     alt={edu.school}
-                    width={28}
-                    height={28}
-                    className="object-contain"
+                    width={32}
+                    height={32}
+                    className="w-full h-full object-cover"
                   />
                 </div>
                 <div className="flex-1 min-w-0">
@@ -272,9 +272,9 @@ export default function CredentialsSection() {
                   <Image
                     src={cert.logo}
                     alt={cert.issuer}
-                    width={28}
-                    height={28}
-                    className="object-contain"
+                    width={32}
+                    height={32}
+                    className="w-full h-full object-cover"
                   />
                 </div>
                 <div className="flex-1 min-w-0">
