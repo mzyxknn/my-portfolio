@@ -86,7 +86,7 @@ export default function Sidebar() {
   const handleResumeClick = () => {
     if (typeof window !== 'undefined') {
       // Open PDF in new tab for viewing
-      window.open("/Resume_Precilla, Mc Benny Copper.pdf", "_blank")
+      window.open("/Mc_Benny_Copper_R_Precilla_Resume.pdf", "_blank")
       
       // Optionally trigger download as well
       // Uncomment the lines below if you want automatic download
@@ -157,7 +157,7 @@ export default function Sidebar() {
         >
           <h2 className="text-lg font-bold text-gray-900 dark:text-white mb-1">Mc Benny Copper R. Precilla</h2>
           <p className="text-gray-600 dark:text-gray-300 text-sm mb-1">Open for Junior or Entry Level Position</p>{/*UI/UX Designer • Software Developer*/}
-          <p className="text-xs text-gray-500 dark:text-gray-400 mb-4">Talisay, Camarines Norte, Philippines, 4602</p>
+          <p className="text-xs text-gray-500 dark:text-gray-400 mb-4">Parañaque, Metro Manila</p>
         </motion.div>
 
         {/* Tags */}
@@ -366,7 +366,7 @@ export default function Sidebar() {
                 </div>
                 <div>
                   <p className="text-xs font-medium text-gray-900 dark:text-white">Current Address</p>
-                  <p className="text-xs text-gray-600 dark:text-gray-300">Talisay, Camarines Norte, Philippines, 4602</p>
+                  <p className="text-xs text-gray-600 dark:text-gray-300">Donna St. 1707 L3 B2, Greenvale 1, Marcelo Green Village, Parañaque, Metro Manila, 1700</p>
                 </div>
               </div>
 
@@ -376,7 +376,7 @@ export default function Sidebar() {
                 </div>
                 <div>
                   <p className="text-xs font-medium text-gray-900 dark:text-white">Secondary Address</p>
-                  <p className="text-xs text-gray-600 dark:text-gray-300">Donna St. 1707 L3 B2, Greenvale 1, Marcelo Green Village, Parañaque, Metro Manila, 1700</p>
+                  <p className="text-xs text-gray-600 dark:text-gray-300">Talisay, Camarines Norte, Philippines, 4602</p>
                 </div>
               </div>
 

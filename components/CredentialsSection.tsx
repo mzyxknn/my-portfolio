@@ -2,7 +2,7 @@
 
 import { useState } from "react"
 import { motion } from "framer-motion"
-import { Award, GraduationCap, Eye, ChevronRight } from "lucide-react"
+import { Award, GraduationCap, Eye, ChevronRight, Trophy } from "lucide-react"
 import Image from "next/image"
 
 export default function CredentialsSection() {
@@ -103,6 +103,8 @@ export default function CredentialsSection() {
       school: "Camarines Norte State College",
       period: "2021-2025",
       logo: "/logos/cnsc.png",
+      gwa: "1.6",
+      awards: [{ title: "Best in Thesis", icon: "trophy" }],
     },
     {
       degree: "Science, Technology, Engineering, and Mathematics (STEM)",
@@ -194,9 +196,9 @@ export default function CredentialsSection() {
                 initial={{ opacity: 0, x: -20 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.5, delay: 0.6 + index * 0.1 }}
-                className="flex items-center gap-3 p-3 bg-gray-50 dark:bg-[#333333]/50 rounded-lg border border-gray-200/50 dark:border-[#333333]/30"
+                className="flex items-start gap-3 p-3 bg-gray-50 dark:bg-[#333333]/50 rounded-lg border border-gray-200/50 dark:border-[#333333]/30"
               >
-                <div className="w-8 h-8 bg-gray-200 dark:bg-[#333333] rounded-md flex items-center justify-center overflow-hidden flex-shrink-0">
+                <div className="w-8 h-8 bg-gray-200 dark:bg-[#333333] rounded-md flex items-center justify-center overflow-hidden flex-shrink-0 mt-0.5">
                   <Image
                     src={edu.logo}
                     alt={edu.school}
@@ -210,6 +212,25 @@ export default function CredentialsSection() {
                   <p className="text-xs text-gray-600 dark:text-gray-300">
                     {edu.school} • {edu.period}
                   </p>
+                  {/* GWA and Awards */}
+                  {(edu.gwa || edu.awards) && (
+                    <div className="flex flex-wrap items-center gap-2 mt-2">
+                      {edu.gwa && (
+                        <span className="inline-flex items-center px-2 py-0.5 text-xs font-medium bg-blue-100 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 rounded-md">
+                          GWA: {edu.gwa}
+                        </span>
+                      )}
+                      {edu.awards?.map((award, awardIndex) => (
+                        <span
+                          key={awardIndex}
+                          className="inline-flex items-center gap-1 px-2 py-0.5 text-xs font-medium bg-gradient-to-r from-yellow-100 to-amber-100 dark:from-yellow-900/40 dark:to-amber-900/40 text-yellow-700 dark:text-yellow-300 rounded-md border border-yellow-300/50 dark:border-yellow-600/30"
+                        >
+                          <Trophy size={12} className="text-yellow-500 dark:text-yellow-400" />
+                          {award.title}
+                        </span>
+                      ))}
+                    </div>
+                  )}
                 </div>
               </motion.div>
             ))}
